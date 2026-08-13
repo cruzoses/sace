@@ -1,0 +1,41 @@
+# CakePHP 2.x - .gitignore
+
+# Cache y tmp
+tmp/cache/models/*
+tmp/cache/persistent/*
+tmp/cache/sessions/*
+tmp/logs/*
+!tmp/cache/models/.gitkeep
+!tmp/cache/persistent/.gitkeep
+!tmp/cache/sessions/.gitkeep
+!tmp/logs/.gitkeep
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDEs
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+nbproject/
+
+# Dependencias externas (no van en el repo)
+Vendor/cakephp/
+Vendor/securimage/
+Vendor/tcpdf/
+Vendor/phpexcel/
+Vendor/cezpdf/
+Vendor/phpqrcode/
+Vendor/barcode39/
+
+# Imagenes de uploads
+webroot/img/uploads/
+webroot/files/
+
+# Archivos generados
+*.log
